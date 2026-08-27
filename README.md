@@ -11,6 +11,8 @@ Drawn from the app’s “morning letter” theme:
 - Ink `#141210`
 - Navy accent `#1E3A5F`
 
+Do not use em dashes (—) in copy. Prefer a hyphen, a colon, or a full stop.
+
 ## Develop
 
 ```bash
@@ -20,6 +22,10 @@ cp .env.example .env
 npm run dev
 ```
 
+That starts Vite at [http://localhost:5173](http://localhost:5173). Use this for day-to-day work: it watches source files. JS and CSS hot-patch; edits to HTML (the homepage FAQ, copy, meta tags) trigger a full page reload.
+
+`npm run preview` does **not** do this. See Build below.
+
 ## Build
 
 ```bash
@@ -27,7 +33,7 @@ npm run build
 npm run preview
 ```
 
-Static output lands in `dist/` (landing page, support, and privacy policy).
+Static output lands in `dist/` (landing page, quiz and trivia pages, support, privacy policy, and 404). `npm run preview` serves that folder at [http://localhost:4173](http://localhost:4173). It is a production-like check of the last build only: it does not watch `index.html` or anything else. Source changes will not show until you `npm run build` again (or switch back to `npm run dev`).
 
 ## Analytics (PostHog)
 

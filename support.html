@@ -6,7 +6,32 @@
     <meta name="theme-color" content="#FAFAF8" />
     <meta
       name="description"
-      content="Support for Dear Jane, the Jane Austen companion app. Contact us and find quick answers."
+      content="Support for Dear Jane, the Jane Austen quiz and trivia app. Contact us and find quick answers."
+    />
+    <link rel="canonical" href="https://dearjaneapp.co.uk/support.html" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dear Jane" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:url" content="https://dearjaneapp.co.uk/support.html" />
+    <meta property="og:title" content="Support - Dear Jane" />
+    <meta
+      property="og:description"
+      content="Support for Dear Jane, the Jane Austen quiz and trivia app."
+    />
+    <meta
+      property="og:image"
+      content="https://dearjaneapp.co.uk/images/app-icon.png"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Support - Dear Jane" />
+    <meta
+      name="twitter:description"
+      content="Support for Dear Jane, the Jane Austen quiz and trivia app."
+    />
+    <meta
+      name="twitter:image"
+      content="https://dearjaneapp.co.uk/images/app-icon.png"
     />
     <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,7 +40,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
       rel="stylesheet"
     />
-    <title>Support - Dear Jane</title>
+    <title>Support - Dear Jane, Jane Austen quiz app</title>
     <style>
       :root {
         --paper: #fafaf8;
@@ -286,6 +311,44 @@
       .site-footer__links {
         margin: 0;
       }
+
+      .social-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 0.35rem 0.85rem;
+        margin: 0.15rem 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 1.65rem;
+        height: 1.65rem;
+        color: var(--ink-muted);
+        text-decoration: none;
+        transition: color 180ms ease;
+      }
+
+      .social-links a:hover,
+      .social-links a:focus-visible {
+        color: var(--wax);
+      }
+
+      .social-links svg {
+        width: 1.15rem;
+        height: 1.15rem;
+        fill: currentColor;
+      }
+
+      .social-links--inline {
+        justify-content: flex-start;
+        margin: 0.85rem 0 1rem;
+      }
     </style>
   </head>
   <body>
@@ -308,9 +371,9 @@
     <main class="policy">
       <h1>Support</h1>
       <p class="lede">
-        Dear Jane is a Jane Austen companion app - Regency scandals, Austen
-        quizzes, and Society Honours. Here is how to reach us and a few quick
-        answers.
+        Dear Jane is a Jane Austen quiz and trivia app - Regency scandals,
+        Austen quizzes, and Society Honours. Here is how to reach us and a few
+        quick answers.
       </p>
 
       <h2 id="contact">Contact</h2>
@@ -336,6 +399,11 @@
           Email: info [at] dearjaneapp [dot] co [dot] uk
         </p>
       </noscript>
+      <nav
+        class="social-links social-links--inline"
+        data-social-links
+        aria-label="Dear Jane on social media"
+      ></nav>
       <p>
         We read every genuine note. Please include your device type (iPhone or
         Android) and a short description of the issue. We aim to reply within a
@@ -388,8 +456,14 @@
         ·
         <a href="./privacy-policy.html">Privacy Policy</a>
       </p>
+      <nav
+        class="social-links"
+        data-social-links
+        aria-label="Dear Jane on social media"
+      ></nav>
     </footer>
 
+    <script type="module" src="/src/social-links-mount.ts"></script>
     <script>
       (function () {
         var el = document.getElementById("support-email");

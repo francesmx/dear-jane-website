@@ -352,6 +352,8 @@ a:hover {
 
 .feature h2,
 .standing h2,
+.reviews h2,
+.faq h2,
 .closing h2 {
   margin: 0;
   font-family: var(--font-display);
@@ -416,20 +418,30 @@ a:hover {
 }
 
 .quiz-ways p {
-  margin: 0.3rem 0 0;
+  margin: 0.35rem 0 0;
   color: var(--ink-muted);
-  font-size: 1rem;
-  line-height: 1.45;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.feature__more {
+  margin: 1.15rem 0 0;
+  font-size: 1.125rem;
+}
+
+.feature__more a {
+  color: var(--wax);
+  font-weight: 600;
 }
 
 .tag {
   display: inline-block;
-  padding: 0.28rem 0.7rem;
+  padding: 0.32rem 0.75rem;
   border-radius: 999px;
   font-family: var(--font-display);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   border: 1px solid transparent;
 }
@@ -450,6 +462,164 @@ a:hover {
   color: #2f6b63;
   background: rgba(47, 107, 99, 0.08);
   border-color: rgba(47, 107, 99, 0.28);
+}
+
+.tag--hard {
+  color: var(--ink);
+  background: rgba(20, 18, 16, 0.06);
+  border-color: rgba(20, 18, 16, 0.22);
+}
+
+.page-hero {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2.35rem var(--gutter) 1.25rem;
+  text-align: center;
+}
+
+.crumbs {
+  margin: 0 0 1rem;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.crumbs a {
+  color: var(--ink-muted);
+}
+
+.crumbs [aria-current="page"] {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.page-hero h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 7vw, 2.85rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.page-hero .lede {
+  margin-top: 0.95rem;
+}
+
+.page-hero .hero__actions {
+  justify-content: center;
+}
+
+.page-section {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1.5rem var(--gutter) 2.25rem;
+}
+
+.page-section h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 5vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.page-section .lede {
+  margin-top: 0.75rem;
+}
+
+.quiz-catalog {
+  list-style: none;
+  margin: 1.15rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.quiz-catalog li {
+  padding: 0.95rem 1.05rem 1rem;
+  border: 1px solid rgba(142, 141, 135, 0.28);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.48);
+}
+
+.quiz-catalog h3 {
+  margin: 0.45rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.quiz-catalog p {
+  margin: 0.4rem 0 0;
+  color: var(--ink-muted);
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.quiz-catalog .tag + .tag {
+  margin-left: 0.35rem;
+}
+
+.trivia-list {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1.15rem 0 0;
+}
+
+.trivia-item {
+  border: 1px solid rgba(142, 141, 135, 0.28);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.48);
+  padding: 0.15rem 0.2rem;
+}
+
+.trivia-item summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.95rem 1.15rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.trivia-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.trivia-item summary::after {
+  content: "Show answer";
+  display: block;
+  margin-top: 0.45rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--wax);
+}
+
+.trivia-item[open] summary::after {
+  content: "Hide answer";
+}
+
+.trivia-item .trivia-answer {
+  margin: 0;
+  padding: 0.85rem 1.15rem 1.1rem;
+  color: var(--ink-muted);
+  font-size: 1.1rem;
+  line-height: 1.5;
+  border-top: 1px solid rgba(142, 141, 135, 0.22);
+}
+
+.trivia-item .trivia-answer strong {
+  color: var(--ink);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--wax);
 }
 
 .standing {
@@ -476,6 +646,117 @@ a:hover {
 .standing__phones .phone {
   width: 100%;
   max-width: 10.5rem;
+}
+
+.reviews {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 2.75rem var(--gutter);
+}
+
+.reviews__intro {
+  max-width: 40rem;
+  margin: 0 auto 1.75rem;
+  text-align: center;
+  padding-inline: calc(var(--text-gutter) - var(--gutter));
+}
+
+.reviews__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.2rem 1.3rem 1.15rem;
+  border-radius: 1.15rem;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.72), rgba(240, 239, 236, 0.88)),
+    var(--paper-deep);
+  border: 1px solid rgba(142, 141, 135, 0.28);
+}
+
+.review-card__stars {
+  margin: 0;
+  color: var(--wax);
+  font-family: system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  line-height: 1;
+}
+
+.review-card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.review-card blockquote {
+  margin: 0;
+  flex: 1;
+}
+
+.review-card blockquote p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.faq {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 2.75rem var(--gutter);
+}
+
+.faq__intro {
+  max-width: 40rem;
+  margin: 0 auto 1.75rem;
+  text-align: center;
+  padding-inline: calc(var(--text-gutter) - var(--gutter));
+}
+
+.faq-list {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.faq-list > div {
+  padding: 0.95rem 0;
+  border-top: 1px solid rgba(142, 141, 135, 0.35);
+}
+
+.faq-list > div:last-child {
+  border-bottom: 1px solid rgba(142, 141, 135, 0.35);
+}
+
+.faq-list dt {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.faq-list dd {
+  margin: 0.4rem 0 0;
+  color: var(--ink-muted);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.faq__intro .hero__actions {
+  justify-content: center;
+  align-items: center;
 }
 
 .closing {
@@ -590,6 +871,39 @@ a:hover {
   gap: 0.35rem 0.55rem;
 }
 
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem 0.85rem;
+  margin: 0.15rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: var(--wax);
+}
+
+.social-links svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: currentColor;
+}
+
 /* Visible by default so a stale/failed JS cache cannot blank the page. */
 .reveal {
   opacity: 1;
@@ -662,7 +976,9 @@ html.js-ready .reveal.is-visible {
 
   .hero__copy,
   .feature__copy,
-  .standing__intro {
+  .standing__intro,
+  .reviews__intro,
+  .faq__intro {
     padding-inline: 0;
   }
 
@@ -677,13 +993,20 @@ html.js-ready .reveal.is-visible {
   }
 
   .feature,
-  .standing {
+  .standing,
+  .reviews,
+  .faq {
     gap: 1.5rem;
     padding: 2.75rem var(--gutter);
   }
 
   .feature__copy {
     text-align: left;
+  }
+
+  .reviews__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
   }
 
   .standing__phones {
@@ -716,6 +1039,12 @@ html.js-ready .reveal.is-visible {
   }
 }
 
+@media (min-width: 640px) {
+  .quiz-catalog {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (min-width: 760px) {
   :root {
     --phone-width: min(100%, 280px);
@@ -727,6 +1056,8 @@ html.js-ready .reveal.is-visible {
 
   .site-nav {
     display: flex;
+    gap: 1rem;
+    font-size: 0.9rem;
   }
 
   .hero {
@@ -762,16 +1093,43 @@ html.js-ready .reveal.is-visible {
 
   .feature h2,
   .standing h2,
+  .reviews h2,
+  .faq h2,
   .closing h2 {
     font-size: clamp(2rem, 4.5vw, 3.2rem);
+  }
+
+  .page-hero h1 {
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+  }
+
+  .page-section h2 {
+    font-size: clamp(1.75rem, 3.5vw, 2.25rem);
   }
 
   .lede {
     font-size: 1.2rem;
   }
 
+  .quiz-ways p,
+  .feature__more,
+  .quiz-catalog p,
+  .trivia-item .trivia-answer {
+    font-size: 1.2rem;
+  }
+
+  .quiz-catalog h3 {
+    font-size: 1.38rem;
+  }
+
+  .trivia-item summary {
+    font-size: 1.28rem;
+  }
+
   .feature,
-  .standing {
+  .standing,
+  .reviews,
+  .faq {
     padding: clamp(2.75rem, 6vw, 4.5rem) var(--gutter);
   }
 
@@ -785,6 +1143,21 @@ html.js-ready .reveal.is-visible {
 }
 
 @media (min-width: 960px) {
+  .site-nav {
+    gap: 1.35rem;
+    font-size: 0.95rem;
+  }
+
+  .reviews__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+
+  .review-card {
+    padding: 1.4rem 1.45rem 1.3rem;
+    border-radius: 1.25rem;
+  }
+
   .hero,
   .feature {
     display: flex;

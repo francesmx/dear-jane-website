@@ -5,6 +5,7 @@ import {
   GET_THE_APP_URL,
   PLAY_STORE_URL,
 } from "./config";
+import { mountSocialLinks } from "./social-links";
 
 initAnalytics();
 
@@ -35,6 +36,7 @@ wireAnchors("[data-get-app]", GET_THE_APP_URL);
 wireAnchors("[data-app-store]", APP_STORE_URL, { external: true });
 wireAnchors("[data-play-store]", PLAY_STORE_URL, { external: true });
 wireAnchors("[data-buy-me-a-coffee]", BUY_ME_A_COFFEE_URL, { external: true });
+mountSocialLinks();
 wireCtaTracking();
 
 const revealElements = document.querySelectorAll<HTMLElement>(".reveal");

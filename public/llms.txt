@@ -1,0 +1,38 @@
+# Dear Jane
+
+> Dear Jane is a free Jane Austen quiz and trivia app for iOS and Android. Fifty Regency scandals. Fifty quizzes. From Pride and Prejudice to Persuasion.
+
+Dear Jane is an unofficial fan work inspired by the novels.
+
+## Product
+
+- Knowledge quizzes (18): ten trivia questions each. Guess the speaker, finish the quote, match the proposal, name the estate. Expert quizzes for Pride and Prejudice, Sense and Sensibility, Mansfield Park, Emma, Northanger Abbey, and Persuasion, plus harder quizzes on minor characters, house staff, Fanny Price’s siblings, and Austen’s life
+- Personality quizzes (8): which heroine, villain, friend, parent, sibling, or social disaster you are; who would hate you; which family would adopt you
+- Opinion quizzes (24): one question each, no wrong answers. Best novel, finest hero, most insufferable character, would you have married Mr Collins, and other Janeite debates
+- Regency scandals: judge a confession, then guess which character it belongs to
+- Standing: rise from a new arrival in Meryton to Austen aficionado; earn Society Honours
+- Platforms: iOS (App Store) and Android (Google Play). Built by a lifelong Jane Austen fan as a gift to the community, so 100% of the content is free. No ads or subscriptions; optional tips if you wish to say thank you
+- Publisher: Frances Maxwell
+- Site: https://dearjaneapp.co.uk/
+
+## Pages
+
+- [Home](https://dearjaneapp.co.uk/): product overview, quizzes, scandals, reviews
+- [Jane Austen quizzes](https://dearjaneapp.co.uk/jane-austen-quizzes): all fifty quizzes by type, with titles and descriptions
+- [Jane Austen trivia](https://dearjaneapp.co.uk/jane-austen-trivia): sixteen sample knowledge questions with answers
+- [Support](https://dearjaneapp.co.uk/support.html): contact and FAQ
+- [Privacy Policy](https://dearjaneapp.co.uk/privacy-policy.html): privacy for the app and website
+
+## Downloads
+
+- [App Store](https://apps.apple.com/app/id6777797638)
+- [Google Play](https://play.google.com/store/apps/details?id=com.francesmx.dearjane)
+
+## Optional
+
+- [Instagram](https://www.instagram.com/dearjaneapp/)
+- [TikTok](https://www.tiktok.com/@dearjaneapp)
+- [YouTube](https://www.youtube.com/@dearjaneapp)
+- [Pinterest](https://uk.pinterest.com/dearjaneapp/)
+- [Facebook](https://www.facebook.com/dearjaneapp)
+- [Threads](https://www.threads.com/@dearjaneapp)
