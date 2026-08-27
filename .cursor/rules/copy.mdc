@@ -1,0 +1,10 @@
+---
+description: Do not use em dashes in copy
+alwaysApply: true
+---
+
+# Copy punctuation
+
+Never use em dashes (—) or en dashes (–) in site copy, titles, meta descriptions, schema, comments, or CSS `content` strings.
+
+Use a hyphen (`-`), a colon, or a full stop instead.

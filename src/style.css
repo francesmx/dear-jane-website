@@ -405,7 +405,6 @@ a:hover {
   padding: 0;
   display: grid;
   gap: 0;
-  text-align: left;
 }
 
 .quiz-ways li {
@@ -420,13 +419,12 @@ a:hover {
 .quiz-ways p {
   margin: 0.35rem 0 0;
   color: var(--ink-muted);
-  font-size: 1.125rem;
-  line-height: 1.5;
+  font-size: 1.05rem;
 }
 
 .feature__more {
   margin: 1.15rem 0 0;
-  font-size: 1.125rem;
+  font-size: 1.05rem;
 }
 
 .feature__more a {
@@ -1107,12 +1105,12 @@ html.js-ready .reveal.is-visible {
     font-size: clamp(1.75rem, 3.5vw, 2.25rem);
   }
 
-  .lede {
+  .lede,
+  .quiz-ways p,
+  .feature__more {
     font-size: 1.2rem;
   }
 
-  .quiz-ways p,
-  .feature__more,
   .quiz-catalog p,
   .trivia-item .trivia-answer {
     font-size: 1.2rem;

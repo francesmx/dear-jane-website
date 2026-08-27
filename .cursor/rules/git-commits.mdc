@@ -1,0 +1,12 @@
+---
+description: Never add Cursor as a git commit co-author
+alwaysApply: true
+---
+
+# Git commit authorship
+
+Never add Cursor as a co-author on commits in this repo.
+
+Do not include a `Co-authored-by: Cursor` trailer, or any other Cursor / cursoragent co-author line, in the commit message.
+
+After `git commit`, inspect the message with `git log -1 --format='%B'`. If a Cursor co-author trailer was injected by the environment, rewrite HEAD with `git commit-tree` and `git update-ref` so the published commit has no such trailer. Do this before push, and only on a commit created in this conversation that has not been pushed.
