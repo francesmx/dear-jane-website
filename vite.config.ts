@@ -1,6 +1,9 @@
 import { resolve } from "node:path";
 import { defineConfig, type Plugin } from "vite";
 
+// Local Vite only. Cloudflare Pages already serves these .html files at the
+// extensionless URL, then 308s .html to that pretty path. A _redirects 200
+// rewrite to .html fights that 308 and loops.
 const prettyPaths = ["/jane-austen-quizzes", "/jane-austen-trivia"];
 
 function prettyHtmlPages(): Plugin {
