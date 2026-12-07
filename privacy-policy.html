@@ -399,7 +399,7 @@
 
     <main class="policy">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated 7 August 2026</p>
+      <p class="updated">Last updated 7 December 2026</p>
 
       <p>
         This Privacy Policy explains how Frances Maxwell (&ldquo;we&rdquo;,
@@ -412,12 +412,15 @@
 
       <div class="note">
         <p>
-          <strong>In short:</strong> Dear Jane has no accounts and no sign-up.
-          Your game progress stays on your device. We use PostHog for product
-          analytics (in the app and, with your cookie choice, on this website)
-          and Sentry for crash reporting, diagnostics, and limited session
-          replay. If you send optional feedback, that note (and any name or
-          email you include) goes to Sentry. Optional tips use Apple In-App
+          <strong>In short:</strong> Dear Jane has no account you create and no
+          sign-up. Your game progress stays on your device. When you finish a
+          quiz or scandal in the production app, your current result is sent to
+          Supabase so we can show how other readers answered. Other people see
+          only the combined totals, not your individual result. We use PostHog
+          for product analytics (in the app and, with your cookie choice, on
+          this website) and Sentry for crash reporting, diagnostics, and limited
+          session replay. If you send optional feedback, that note (and any name
+          or email you include) goes to Sentry. Optional tips use Apple In-App
           Purchase on iOS and Google Play Billing on Android. Tips are never
           required to use Dear Jane.
         </p>
@@ -463,14 +466,58 @@
         <li>Theme preference (light, dark, or system)</li>
         <li>Onboarding and in-app notice dismissals</li>
         <li>
-          A random analytics install ID used only to keep analytics consistent
-          across app launches
+          A random analytics install ID, used to keep analytics consistent
+          across app launches and to identify community results
         </li>
       </ul>
       <p>
-        This local game data is not uploaded to our own servers. The analytics
-        install ID and product events described below may be sent to our
-        analytics provider when analytics are enabled.
+        This local game data is not uploaded as your full progress record. The
+        analytics install ID and product events described below may be sent to
+        our analytics provider when analytics are enabled. Your current quiz or
+        scandal result may also be sent to Supabase, as described under
+        Community results.
+      </p>
+
+      <h3>Community results (Supabase)</h3>
+      <p>
+        Dear Jane shows how other readers answered each quiz and scandal. To do
+        that, the app uses
+        <a href="https://supabase.com/privacy">Supabase</a>. You do not create
+        an account or choose a password. The app signs in anonymously so it can
+        read the combined totals and, in production builds, record your current
+        result.
+      </p>
+      <p>
+        In production, finishing a quiz or scandal sends one current result for
+        that quiz or scandal. Supabase stores:
+      </p>
+      <ul>
+        <li>The same analytics install ID described above</li>
+        <li>Which quiz or scandal you finished</li>
+        <li>
+          Your current result: a knowledge quiz score, the outcome of another
+          quiz, or, for a scandal, your verdict and whether you guessed the
+          writer correctly
+        </li>
+        <li>The time that result was saved or updated</li>
+      </ul>
+      <p>
+        If you answer the same quiz or scandal again, the new result replaces
+        the one already stored. Results already on your device the first time
+        this feature runs are saved without being added to the public totals, so
+        an earlier completion is not counted twice.
+      </p>
+      <p>
+        Other readers see only the combined totals. Your individual result is
+        not shown in the app, and other users of the database cannot read the
+        vote records. Development and preview builds can read the totals but do
+        not send a result.
+      </p>
+      <p>
+        The anonymous sign-in creates a session stored on your device and a
+        matching anonymous user on Supabase. That session is separate from the
+        install ID stored with your result. Supabase may also receive technical
+        details needed to operate the service, such as an IP address.
       </p>
 
       <h3>Information you choose to send us</h3>
@@ -606,7 +653,10 @@
 
       <h3>What we do not collect</h3>
       <ul>
-        <li>No user accounts or sign-in</li>
+        <li>
+          No account you create, and no sign-in with your name, email, or a
+          social login
+        </li>
         <li>No precise GPS location</li>
         <li>
           No push notification tokens (Dear Jane does not send push
@@ -623,6 +673,9 @@
       <p>We process information to:</p>
       <ul>
         <li>Provide and operate Dear Jane on your device</li>
+        <li>
+          Show combined totals of how readers answered each quiz and scandal
+        </li>
         <li>
           Understand usage trends and improve features, content, and reliability
         </li>
@@ -644,9 +697,9 @@
       <ul>
         <li>
           <strong>Legitimate interests</strong> - to operate, secure, and
-          improve Dear Jane through analytics, crash reporting, diagnostics, and
-          limited session replay, in a way that we believe does not override
-          your rights.
+          improve Dear Jane through community result totals, analytics, crash
+          reporting, diagnostics, and limited session replay, in a way that we
+          believe does not override your rights.
         </li>
         <li>
           <strong>Consent</strong> - where you choose to send feedback with
@@ -670,6 +723,9 @@
         to run the Services:
       </p>
       <ul>
+        <li>
+          <strong>Supabase</strong> - anonymous sign-in and community results
+        </li>
         <li><strong>PostHog</strong> - product analytics</li>
         <li>
           <strong>Sentry</strong> - crash reporting, diagnostics, session
@@ -702,6 +758,12 @@
           use Fresh start in Settings, clear app data, or uninstall the app
           (noting that some secure-storage values may persist across reinstall
           on the same device depending on platform behaviour).
+        </li>
+        <li>
+          <strong>Community results</strong> are kept in Supabase so the totals
+          stay accurate, including when a later answer replaces an earlier one.
+          They are kept until you ask us to delete them, unless a longer period
+          is required by law. Fresh start does not delete them.
         </li>
         <li>
           <strong>Analytics and diagnostics</strong> are retained in PostHog and
@@ -746,9 +808,10 @@
       </p>
       <p>
         <strong>Fresh start in the app</strong> deletes local game progress and
-        preferences on your device. It does not by itself delete analytics or
-        crash/feedback records already held by PostHog or Sentry. To request
-        deletion of server-side data associated with your install or feedback,
+        preferences on your device. It does not by itself delete community
+        results already held by Supabase, or analytics or crash/feedback records
+        already held by PostHog or Sentry. To request deletion of server-side
+        data associated with your install, community results, or feedback,
         contact us.
       </p>
 
@@ -772,8 +835,8 @@
           <tr>
             <td>A. Identifiers</td>
             <td>
-              Analytics install ID; IP address; optional email if you include
-              one in feedback
+              Analytics install ID (also stored with your community results); IP
+              address; optional email if you include one in feedback
             </td>
             <td>Yes</td>
           </tr>
@@ -806,8 +869,8 @@
           <tr>
             <td>F. Internet or other electronic network activity</td>
             <td>
-              App screens, product events, diagnostics, crash data, and session
-              replay
+              App screens, product events, community quiz and scandal results,
+              diagnostics, crash data, and session replay
             </td>
             <td>Yes</td>
           </tr>
@@ -891,8 +954,8 @@
       <p>
         Use Fresh start in Dear Jane Settings to clear local progress on your
         device. To request access to, correction of, or deletion of personal
-        information held by us or our processors (including analytics, crash, or
-        feedback data), email
+        information held by us or our processors (including community results,
+        analytics, crash, or feedback data), email
         <a href="mailto:info@dearjaneapp.co.uk">info@dearjaneapp.co.uk</a>
         with enough detail for us to locate your request (for example the email
         used in feedback, or approximate dates and device type). We will respond
