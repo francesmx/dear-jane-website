@@ -414,8 +414,8 @@
         <p>
           <strong>In short:</strong> Dear Jane has no account you create and no
           sign-up. Your game progress stays on your device. When you finish a
-          quiz or scandal in the production app, your current result is sent to
-          Supabase so we can show how other readers answered. Other people see
+          quiz or scandal, your current result is sent to Supabase so we can
+          show how other readers answered. Other people see
           only the combined totals, not your individual result. We use PostHog
           for product analytics (in the app and, with your cookie choice, on
           this website) and Sentry for crash reporting, diagnostics, and limited
@@ -484,12 +484,11 @@
         that, the app uses
         <a href="https://supabase.com/privacy">Supabase</a>. You do not create
         an account or choose a password. The app signs in anonymously so it can
-        read the combined totals and, in production builds, record your current
-        result.
+        read the combined totals and record your current result.
       </p>
       <p>
-        In production, finishing a quiz or scandal sends one current result for
-        that quiz or scandal. Supabase stores:
+        Finishing a quiz or scandal sends one current result for that quiz or
+        scandal. Supabase stores:
       </p>
       <ul>
         <li>The same analytics install ID described above</li>
@@ -510,8 +509,7 @@
       <p>
         Other readers see only the combined totals. Your individual result is
         not shown in the app, and other users of the database cannot read the
-        vote records. Development and preview builds can read the totals but do
-        not send a result.
+        vote records.
       </p>
       <p>
         The anonymous sign-in creates a session stored on your device and a
@@ -530,10 +528,9 @@
 
       <h3>Product analytics (PostHog) - app</h3>
       <p>
-        In preview and production builds, Dear Jane uses
+        Dear Jane uses
         <a href="https://posthog.com/privacy">PostHog</a>
         (EU cloud) to understand how the app is used and to improve it.
-        Analytics are disabled in local development builds.
       </p>
       <p>PostHog may receive:</p>
       <ul>
